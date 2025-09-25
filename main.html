@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheet.css" />
+  </head>
+  <body>
+    <div class="main">
+      <nav>
+        <div>Calculator</div>
+      </nav>
+
+      <div class="container">
+        <div class="keydis">
+          <h3 class="keyact" id="keyaction"></h3>
+          <h1 id="result">=</h1>
+        </div>
+        <table>
+          <tr>
+            <div>
+              <button onclick="cleardata()">C</button
+              ><button onclick="backspace()">⌫</button
+              ><button onclick="update(event)">%</button
+              ><button onclick="update(event)">/</button>
+            </div>
+          </tr>
+          <tr>
+            <div>
+              <button onclick="update(event)">9</button
+              ><button onclick="update(event)">8</button
+              ><button onclick="update(event)">7</button
+              ><button onclick="update(event)">*</button>
+            </div>
+          </tr>
+          <tr>
+            <div>
+              <button onclick="update(event)">6</button
+              ><button onclick="update(event)">5</button
+              ><button onclick="update(event)">4</button
+              ><button onclick="update(event)">-</button>
+            </div>
+          </tr>
+          <tr>
+            <div>
+              <button onclick="update(event)">1</button
+              ><button onclick="update(event)">2</button
+              ><button onclick="update(event)">3</button
+              ><button onclick="update(event)">+</button>
+            </div>
+          </tr>
+          <tr>
+            <div>
+              <button onclick="update(event)">00</button
+              ><button onclick="update(event)">0</button
+              ><button onclick="update(event)">.</button
+              ><button class="btnequal" onclick="calculation()">=</button>
+            </div>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
